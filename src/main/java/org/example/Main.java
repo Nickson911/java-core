@@ -2,62 +2,27 @@ package org.example;
 
 public class Main {
     public static void main(String[] args) {
-        BlockingQueue<Integer> queue = new BlockingQueue<>(5);
+        ConcurrentBank bank = new ConcurrentBank();
 
-        Thread producer1 = new Thread(() -> {
-            try {
-                for (int i = 1; i <= 15; i++) {
-                    System.out.println("Producer 1: adding Task-" + i);
-                    queue.enqueue(i);
-                    Thread.sleep(300);
-                }
-            } catch (InterruptedException e) {
-                Thread.currentThread().interrupt();
-            }
-        });
+        // Создание счетов
+        BankAccount account1 = bank.createAccount(1000);
+        BankAccount account2 = bank.createAccount(500);
 
-        Thread producer2 = new Thread(() -> {
-            try {
-                for (int i = 1; i <= 8; i++) {
-                    System.out.println("Producer 2: adding Job-" + i);
-                    queue.enqueue(i);
-                    Thread.sleep(400);
-                }
-            } catch (InterruptedException e) {
-                Thread.currentThread().interrupt();
-            }
-        });
+        // Перевод между счетами
+        Thread transferThread1 = new Thread(() -> bank.transfer(account1, account2, 200));
+        Thread transferThread2 = new Thread(() -> bank.transfer(account2, account1, 100));
 
-        Thread consumer1 = new Thread(() -> {
-            try {
-                for (int i = 0; i < 12; i++) {
-                    int value = queue.dequeue();
-                    System.out.println("Consumer 1: got " + value +
-                            " (queue size: " + queue.size() + ")");
-                    Thread.sleep(600);
-                }
-            } catch (InterruptedException e) {
-                Thread.currentThread().interrupt();
-            }
-        });
+        transferThread1.start();
+        transferThread2.start();
 
-        Thread consumer2 = new Thread(() -> {
-            try {
-                for (int i = 0; i < 11; i++) {
-                    int value = queue.dequeue();
-                    System.out.println("Consumer 2: got " + value +
-                            " (queue size: " + queue.size() + ")");
-                    Thread.sleep(500);
-                }
-            } catch (InterruptedException e) {
-                Thread.currentThread().interrupt();
-            }
-        });
+        try {
+            transferThread1.join();
+            transferThread2.join();
+        } catch (InterruptedException e) {
+            e.printStackTrace();
+        }
 
-        producer1.start();
-        producer2.start();
-        consumer1.start();
-        consumer2.start();
+        // Вывод общего баланса
+        System.out.println("Total balance: " + bank.getTotalBalance());
     }
 }
-
