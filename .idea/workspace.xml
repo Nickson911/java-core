@@ -4,12 +4,11 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="abcabc3d-adb7-43e6-b18c-c56979f1a93e" name="Changes" comment="Task 6">
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/Order.java" afterDir="false" />
+    <list default="true" id="abcabc3d-adb7-43e6-b18c-c56979f1a93e" name="Changes" comment="Task 7">
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/Student.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/DataAggregator.java" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/org/example/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/example/Main.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/ProductInfo.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/Order.java" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -26,7 +25,7 @@
   <component name="Git.Settings">
     <option name="RECENT_BRANCH_BY_REPOSITORY">
       <map>
-        <entry key="$PROJECT_DIR$" value="java-core-task5" />
+        <entry key="$PROJECT_DIR$" value="java-core-task6" />
       </map>
     </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
@@ -57,7 +56,7 @@
     "Application.Main.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "SHARE_PROJECT_CONFIGURATION_FILES": "true",
-    "git-widget-placeholder": "java-core-task6",
+    "git-widget-placeholder": "java-core-task7",
     "kotlin-language-version-configured": "true",
     "last_opened_file_path": "E:/j/Задания практические для ИТК/java-core-task2",
     "node.js.detected.package.eslint": "true",
@@ -119,7 +118,7 @@
       <workItem from="1780826770073" duration="2956000" />
       <workItem from="1780924277418" duration="1407000" />
       <workItem from="1780926581131" duration="354000" />
-      <workItem from="1780926944299" duration="3811000" />
+      <workItem from="1780926944299" duration="5886000" />
     </task>
     <task id="LOCAL-00001" summary="Initial commit">
       <option name="closed" value="true" />
@@ -177,7 +176,15 @@
       <option name="project" value="LOCAL" />
       <updated>1780928615410</updated>
     </task>
-    <option name="localTasksCounter" value="8" />
+    <task id="LOCAL-00008" summary="Task 7">
+      <option name="closed" value="true" />
+      <created>1780931001413</created>
+      <option name="number" value="00008" />
+      <option name="presentableId" value="LOCAL-00008" />
+      <option name="project" value="LOCAL" />
+      <updated>1780931001413</updated>
+    </task>
+    <option name="localTasksCounter" value="9" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -190,6 +197,7 @@
     <MESSAGE value="Task 4" />
     <MESSAGE value="Task 5" />
     <MESSAGE value="Task 6" />
-    <option name="LAST_COMMIT_MESSAGE" value="Task 6" />
+    <MESSAGE value="Task 7" />
+    <option name="LAST_COMMIT_MESSAGE" value="Task 7" />
   </component>
 </project>
