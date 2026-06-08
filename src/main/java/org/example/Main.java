@@ -2,6 +2,10 @@ package org.example;
 
 public class Main {
     public static void main(String[] args) {
-        System.out.println("Hello World!");
+        DataAggregator aggregator = new DataAggregator();
+        ProductInfo product = aggregator.aggregateProductInfo("Ноутбук");
+        System.out.println(product);
     }
 }
+
+
